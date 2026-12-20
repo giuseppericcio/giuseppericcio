@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Giuseppe Riccio</h1>
-<h3 align="center">A Data Engineering MSc. Graduated Student @ University of Naples Federico II</h3>
+<h3 align="center">A PhD Student in Information Technology and Electrical Engineering & Research Fellow @ University of Naples Federico II</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=giuseppericcio" alt="giuseppericcio"/>
@@ -13,7 +13,7 @@
  
 - 👨‍💻 All of my projects are available at [Repositories](https://github.com/giuseppericcio?tab=repositories)
 
-- 📫 How to reach me **giuseppe.riccio9@studenti.unina.it**
+- 📫 How to reach me **giuseppe.riccio3@unina.it**
 
 <h3 align="left">View my papers:</h3>
 <a href="https://scholar.google.com/citations?user=et4jCA4AAAAJ" target="_blank">
