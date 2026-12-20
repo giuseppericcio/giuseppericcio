@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Giuseppe Riccio</h1>
-<h3 align="center">A PhD Student in Information Technology and Electrical Engineering & Research Fellow @ University of Naples Federico II</h3>
+<h3 align="center">PhD Student in Information Technology and Electrical Engineering & Research Fellow @ University of Naples Federico II</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=giuseppericcio" alt="giuseppericcio"/>
